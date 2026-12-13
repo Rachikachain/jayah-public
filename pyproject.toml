@@ -7,7 +7,7 @@ name = "jayah"
 version = "0.1.0"
 description = "Deterministic runtime security for AI agents and MCP servers: SDK, CLI and MCP tools. Local-first, stdlib core."
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = "BUSL-1.1"
 requires-python = ">=3.10"
 authors = [{ name = "deliciosoradha" }]
 keywords = ["ai-agents", "mcp", "guardrails", "deterministic", "runtime-security", "local-first"]
