@@ -9,7 +9,7 @@ description = "Deterministic runtime security for AI agents and MCP servers: SDK
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
-authors = [{ name = "deliciosoradha" }]
+authors = [{ name = "Rachikachain" }]
 keywords = ["ai-agents", "mcp", "guardrails", "deterministic", "runtime-security", "local-first"]
 # Zero required runtime dependencies: the core is stdlib-only by design.
 dependencies = []
@@ -26,8 +26,8 @@ tattva = "tattva_swarm.cli:main"
 tattva-mcp = "tattva_swarm.mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/deliciosoradha/jayah-public"
-Repository = "https://github.com/deliciosoradha/jayah-public"
+Homepage = "https://github.com/Rachikachain/jayah-public"
+Repository = "https://github.com/Rachikachain/jayah-public"
 
 [tool.setuptools.packages.find]
 where = ["src"]
