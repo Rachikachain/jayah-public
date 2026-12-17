@@ -17,7 +17,7 @@ plus the Rust core and the DharmaGate guardrail spec.
 ## Install — one command
 
 ```bash
-pip install git+https://github.com/deliciosoradha/jayah-public.git
+pip install git+https://github.com/Rachikachain/jayah-public.git
 ```
 
 Optional: build the Rust core (faster swarm engine, hardened code runner):
